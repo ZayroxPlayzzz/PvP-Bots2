@@ -1,8 +1,8 @@
 {
   "name": "Scarlet SMP PvP Bot",
   "bot-account": {
-    "username": "CrimsonHawk",
-    "password": "umerking",
+    "username": "BlazeWarden",
+    "password": "",
     "type": "offline"
   },
   "server": {
@@ -21,13 +21,13 @@
     "auto-auth": {
       "enabled": true,
       "password": "",
-      "registerCommand": "/register umerking umerking",
-      "loginCommand": "/login umerking",
+      "registerCommand": "",
+      "loginCommand": "",
       "commandDelayMs": 1500,
       "registerFallbackMs": 7000,
       "loginFallbackMs": 12000,
-      "registerPassword": "umerking",
-      "loginPassword": "umerking"
+      "registerPassword": "",
+      "loginPassword": ""
     },
     "anti-afk": {
       "enabled": true,
